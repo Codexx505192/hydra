@@ -1,0 +1,265 @@
+
+@media(max-width: 1200px){
+    .container{
+        width: 900px;
+        /* background-color: aqua; */
+    }
+
+    .right{
+        gap: 10px;
+    }
+
+    .ul1{
+        gap: 30px;
+    }
+
+
+    .why_grid{
+        grid-template-columns: repeat(4,1fr);
+      }
+
+     .bottom_block2{
+        flex-direction: column;
+     }
+
+     .itm3:nth-child(4){
+     display: none;
+     }
+
+
+     .in1{
+     width: 300px;
+    }
+
+    .in3{
+     width: 300px;
+    }
+
+    .inp_subject {
+        width: 300px;
+    }
+
+    .form_g1{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nlp{
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .inp_tell{
+        width: 300px;
+    }
+
+    .tel{
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .top_footer{
+        flex-direction: column;
+    }
+
+
+    .txt27{
+        font-size: 24px;
+    }
+    .txt28{
+        font-size: 24px;
+    }
+
+}
+
+
+@media(max-width: 900px){
+    .container{
+        container: 700px;
+    }
+
+    .why_grid{
+        grid-template-columns: repeat(3,1fr);
+
+      }
+
+      .bottom_block{
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+
+   
+}
+
+
+@media(max-width: 786px){
+    .container{
+        width: 500px;
+        padding: 0 12px;
+    }
+
+    
+
+    .btn2{
+        display: none;
+    }
+
+    .btn{
+        display: none;
+    }    
+
+
+    .banner{
+        flex-direction: column;
+    }
+
+    .flx2{
+       display: none;
+    }
+
+    .flx3{
+      display: none;
+    }
+
+    .ul1{
+        display: none;
+    }
+
+    .a1{
+        display: none;
+    }
+
+    .btn3{
+        margin: 0 0 53px;
+    }
+
+    .flx{
+        justify-content: center;
+    }
+
+
+
+    .txt1{
+        font-size: 40px;
+    }
+
+    
+    .txt11{
+        display: none;
+    }
+
+    .banner_2{
+        flex-direction: column;
+        gap: 118px;
+    }
+
+    .txt14{
+    font-size: 12px;
+    }
+
+
+    .txt16{
+        font-size: 25px;
+    }
+
+    .txt17{
+        display: none;
+    }
+
+    .menu{
+        display: flex;
+    }
+
+
+
+
+
+    .why_grid{
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .bottom_block{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .tevhnologies_banner{
+        text-align: center;
+      }
+
+      .txt20{
+        font-size: 20px;
+      }
+
+      .txt21{
+        font-size: 20px;
+      }
+
+      
+    .txt24{
+        display: none;
+    }
+}
+
+
+
+@media(max-width: 576px){
+    .container{
+        width: 100%;
+        padding: 0 12px;
+    }
+    
+   
+
+    .txt11{
+        display: none;
+    }
+
+    .banner_2{
+        flex-direction: column;
+    }
+
+    .btn4{
+        display: none;
+    }
+
+    
+
+    .top1{
+        justify-content: center;
+    }
+
+    .txt17{
+        display: none;
+    }
+
+    .menu{
+        display: flex;
+    }
+
+    .btn2{
+        display: none;
+    }
+
+    .btn{
+        display: none;
+    }  
+    
+    .why_grid{
+        grid-template-columns: repeat(1,1fr);
+      }
+
+
+      .bottom_block{
+        grid-template-columns: repeat(1, 1fr);
+        align-items: center;
+        justify-content: center;
+        gap: 21px;
+      }
+   
+
+      
+}
